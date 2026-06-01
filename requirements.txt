@@ -10,3 +10,6 @@ pytest
 pytest-cov
 ruff
 httpx2
+ultralytics
+opencv-python
+supervision
