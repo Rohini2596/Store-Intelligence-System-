@@ -1,0 +1,11 @@
+data/raw/
+*.mp4
+outputs/
+__pycache__/
+.pytest_cache/
+.coverage
+.env
+.git/
+.venv/
+video_deps/
+.video_deps/

@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+python-dotenv
+requests
+streamlit
+pytest
+pytest-cov
+ruff
+httpx2
