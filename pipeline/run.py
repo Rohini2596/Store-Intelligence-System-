@@ -139,7 +139,7 @@ def process_video(video_path: Path, camera_id: str, detector: PersonDetector):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--videos", default="data/raw/CCTV Footage")
+    parser.add_argument("--videos", default="data/raw/CCTV_Footage")
     parser.add_argument("--output", default="outputs/events.jsonl")
     parser.add_argument("--model", default="yolo11n.pt")
     args = parser.parse_args()
